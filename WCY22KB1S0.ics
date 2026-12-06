@@ -3939,33 +3939,6 @@ DESCRIPTION:WF (ć) - [56]
 LOCATION:-
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Projekt z zakresu bezpieczeństwa informacji - (projekt)
-DTSTART;TZID=Europe/Warsaw:20261208T133000
-DTEND;TZID=Europe/Warsaw:20261208T150500
-UID:2026_12_08_block4_WCY22KB1S0_Projekt_z_zakresu_bezpieczeństwa_informa
- @wcy-planner
-DESCRIPTION:Pzbi (P) 226 S St[11]
-LOCATION:226 S
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Projekt z zakresu bezpieczeństwa informacji - (projekt)
-DTSTART;TZID=Europe/Warsaw:20261208T160000
-DTEND;TZID=Europe/Warsaw:20261208T173500
-UID:2026_12_08_block5_WCY22KB1S0_Projekt_z_zakresu_bezpieczeństwa_informa
- @wcy-planner
-DESCRIPTION:Pzbi (P) 226 S St[12]
-LOCATION:226 S
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Projekt z zakresu bezpieczeństwa informacji - (projekt)
-DTSTART;TZID=Europe/Warsaw:20261208T175000
-DTEND;TZID=Europe/Warsaw:20261208T192500
-UID:2026_12_08_block6_WCY22KB1S0_Projekt_z_zakresu_bezpieczeństwa_informa
- @wcy-planner
-DESCRIPTION:Pzbi (P) 226 S St[13]
-LOCATION:226 S
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Wychowanie fizyczne (ćwiczenia)
 DTSTART;TZID=Europe/Warsaw:20261210T080000
 DTEND;TZID=Europe/Warsaw:20261210T093500
@@ -4290,7 +4263,7 @@ DTSTART;TZID=Europe/Warsaw:20261222T133000
 DTEND;TZID=Europe/Warsaw:20261222T150500
 UID:2026_12_22_block4_WCY22KB1S0_Projekt_z_zakresu_bezpieczeństwa_informa
  @wcy-planner
-DESCRIPTION:Pzbi (P) 226 S St[14]
+DESCRIPTION:Pzbi (P) 226 S St[11]
 LOCATION:226 S
 END:VEVENT
 BEGIN:VEVENT
@@ -4299,7 +4272,7 @@ DTSTART;TZID=Europe/Warsaw:20261222T160000
 DTEND;TZID=Europe/Warsaw:20261222T173500
 UID:2026_12_22_block5_WCY22KB1S0_Projekt_z_zakresu_bezpieczeństwa_informa
  @wcy-planner
-DESCRIPTION:Pzbi (P) 226 S St[15]
+DESCRIPTION:Pzbi (P) 226 S St[12]
 LOCATION:226 S
 END:VEVENT
 BEGIN:VEVENT
@@ -4308,7 +4281,7 @@ DTSTART;TZID=Europe/Warsaw:20261222T175000
 DTEND;TZID=Europe/Warsaw:20261222T192500
 UID:2026_12_22_block6_WCY22KB1S0_Projekt_z_zakresu_bezpieczeństwa_informa
  @wcy-planner
-DESCRIPTION:Pzbi (P) 226 S St[16]
+DESCRIPTION:Pzbi (P) 226 S St[13]
 LOCATION:226 S
 END:VEVENT
 BEGIN:VEVENT
@@ -4459,7 +4432,7 @@ DTSTART;TZID=Europe/Warsaw:20270112T133000
 DTEND;TZID=Europe/Warsaw:20270112T150500
 UID:2027_01_12_block4_WCY22KB1S0_Projekt_z_zakresu_bezpieczeństwa_informa
  @wcy-planner
-DESCRIPTION:Pzbi (P) 228 S St[17]
+DESCRIPTION:Pzbi (P) 228 S St[14]
 LOCATION:228 S
 END:VEVENT
 BEGIN:VEVENT
@@ -4468,7 +4441,7 @@ DTSTART;TZID=Europe/Warsaw:20270112T160000
 DTEND;TZID=Europe/Warsaw:20270112T173500
 UID:2027_01_12_block5_WCY22KB1S0_Projekt_z_zakresu_bezpieczeństwa_informa
  @wcy-planner
-DESCRIPTION:Pzbi (P) 228 S St[18]
+DESCRIPTION:Pzbi (P) 228 S St[15]
 LOCATION:228 S
 END:VEVENT
 BEGIN:VEVENT
@@ -4477,7 +4450,7 @@ DTSTART;TZID=Europe/Warsaw:20270112T175000
 DTEND;TZID=Europe/Warsaw:20270112T192500
 UID:2027_01_12_block6_WCY22KB1S0_Projekt_z_zakresu_bezpieczeństwa_informa
  @wcy-planner
-DESCRIPTION:Pzbi (P) 228 S St[19]
+DESCRIPTION:Pzbi (P) 228 S St[16]
 LOCATION:228 S
 END:VEVENT
 BEGIN:VEVENT
@@ -4610,6 +4583,33 @@ DTEND;TZID=Europe/Warsaw:20270119T131500
 UID:2027_01_19_block3_WCY22KB1S0_Wychowanie_fizyczne@wcy-planner
 DESCRIPTION:WF (ć) - [67]
 LOCATION:-
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Projekt z zakresu bezpieczeństwa informacji - (projekt)
+DTSTART;TZID=Europe/Warsaw:20270119T133000
+DTEND;TZID=Europe/Warsaw:20270119T150500
+UID:2027_01_19_block4_WCY22KB1S0_Projekt_z_zakresu_bezpieczeństwa_informa
+ @wcy-planner
+DESCRIPTION:Pzbi (P) 227 S St[17]
+LOCATION:227 S
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Projekt z zakresu bezpieczeństwa informacji - (projekt)
+DTSTART;TZID=Europe/Warsaw:20270119T160000
+DTEND;TZID=Europe/Warsaw:20270119T173500
+UID:2027_01_19_block5_WCY22KB1S0_Projekt_z_zakresu_bezpieczeństwa_informa
+ @wcy-planner
+DESCRIPTION:Pzbi (P) 227 S St[18]
+LOCATION:227 S
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Projekt z zakresu bezpieczeństwa informacji - (projekt)
+DTSTART;TZID=Europe/Warsaw:20270119T175000
+DTEND;TZID=Europe/Warsaw:20270119T192500
+UID:2027_01_19_block6_WCY22KB1S0_Projekt_z_zakresu_bezpieczeństwa_informa
+ @wcy-planner
+DESCRIPTION:Pzbi (P) 227 S St[19]
+LOCATION:227 S
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Język angielski - (ćwiczenia)
