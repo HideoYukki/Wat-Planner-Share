@@ -4706,30 +4706,6 @@ DESCRIPTION:Sr (w) 316 S SŁ[8]
 LOCATION:316 S
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Zabezpieczenie medyczne (ćwiczenia)
-DTSTART;TZID=Europe/Warsaw:20270115T133000
-DTEND;TZID=Europe/Warsaw:20270115T150500
-UID:2027_01_15_block4_WCY22KC1S0_Zabezpieczenie_medyczne@wcy-planner
-DESCRIPTION:ZaMe (ć) AW 7 [10]
-LOCATION:AW 7
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Zabezpieczenie medyczne (ćwiczenia)
-DTSTART;TZID=Europe/Warsaw:20270115T160000
-DTEND;TZID=Europe/Warsaw:20270115T173500
-UID:2027_01_15_block5_WCY22KC1S0_Zabezpieczenie_medyczne@wcy-planner
-DESCRIPTION:ZaMe (ć) AW 7 [11]
-LOCATION:AW 7
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Zabezpieczenie medyczne (ćwiczenia)
-DTSTART;TZID=Europe/Warsaw:20270115T175000
-DTEND;TZID=Europe/Warsaw:20270115T192500
-UID:2027_01_15_block6_WCY22KC1S0_Zabezpieczenie_medyczne@wcy-planner
-DESCRIPTION:ZaMe (ć) AW 7 [12]
-LOCATION:AW 7
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:XWychowanie fizyczne - (ćwiczenia)
 DTSTART;TZID=Europe/Warsaw:20270116T095000
 DTEND;TZID=Europe/Warsaw:20270116T112500
@@ -4742,7 +4718,7 @@ SUMMARY:Zabezpieczenie medyczne (ćwiczenia)
 DTSTART;TZID=Europe/Warsaw:20270118T133000
 DTEND;TZID=Europe/Warsaw:20270118T150500
 UID:2027_01_18_block4_WCY22KC1S0_Zabezpieczenie_medyczne@wcy-planner
-DESCRIPTION:ZaMe (ć) AW 1 [13]
+DESCRIPTION:ZaMe (ć) AW 1 [10]
 LOCATION:AW 1
 END:VEVENT
 BEGIN:VEVENT
@@ -4750,7 +4726,7 @@ SUMMARY:Zabezpieczenie medyczne (ćwiczenia)
 DTSTART;TZID=Europe/Warsaw:20270118T160000
 DTEND;TZID=Europe/Warsaw:20270118T173500
 UID:2027_01_18_block5_WCY22KC1S0_Zabezpieczenie_medyczne@wcy-planner
-DESCRIPTION:ZaMe (ć) AW 1 [14]
+DESCRIPTION:ZaMe (ć) AW 1 [11]
 LOCATION:AW 1
 END:VEVENT
 BEGIN:VEVENT
@@ -4758,7 +4734,7 @@ SUMMARY:Zabezpieczenie medyczne (ćwiczenia)
 DTSTART;TZID=Europe/Warsaw:20270118T175000
 DTEND;TZID=Europe/Warsaw:20270118T192500
 UID:2027_01_18_block6_WCY22KC1S0_Zabezpieczenie_medyczne@wcy-planner
-DESCRIPTION:ZaMe (ć) AW 1 [15]
+DESCRIPTION:ZaMe (ć) AW 1 [12]
 LOCATION:AW 1
 END:VEVENT
 BEGIN:VEVENT
@@ -4809,7 +4785,7 @@ SUMMARY:Zabezpieczenie medyczne (ćwiczenia)
 DTSTART;TZID=Europe/Warsaw:20270121T080000
 DTEND;TZID=Europe/Warsaw:20270121T093500
 UID:2027_01_21_block1_WCY22KC1S0_Zabezpieczenie_medyczne@wcy-planner
-DESCRIPTION:ZaMe (ć) AW 7 [16]
+DESCRIPTION:ZaMe (ć) AW 7 [13]
 LOCATION:AW 7
 END:VEVENT
 BEGIN:VEVENT
@@ -4817,7 +4793,7 @@ SUMMARY:Zabezpieczenie medyczne (ćwiczenia)
 DTSTART;TZID=Europe/Warsaw:20270121T095000
 DTEND;TZID=Europe/Warsaw:20270121T112500
 UID:2027_01_21_block2_WCY22KC1S0_Zabezpieczenie_medyczne@wcy-planner
-DESCRIPTION:ZaMe (ć) AW 7 [17]
+DESCRIPTION:ZaMe (ć) AW 7 [14]
 LOCATION:AW 7
 END:VEVENT
 BEGIN:VEVENT
@@ -4825,8 +4801,16 @@ SUMMARY:Zabezpieczenie medyczne (ćwiczenia)
 DTSTART;TZID=Europe/Warsaw:20270121T114000
 DTEND;TZID=Europe/Warsaw:20270121T131500
 UID:2027_01_21_block3_WCY22KC1S0_Zabezpieczenie_medyczne@wcy-planner
-DESCRIPTION:ZaMe (ć) AW 7 [18]
+DESCRIPTION:ZaMe (ć) AW 7 [15]
 LOCATION:AW 7
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Wychowanie fizyczne (ćwiczenia)
+DTSTART;TZID=Europe/Warsaw:20270121T160000
+DTEND;TZID=Europe/Warsaw:20270121T173500
+UID:2027_01_21_block5_WCY22KC1S0_Wychowanie_fizyczne@wcy-planner
+DESCRIPTION:WF (ć) - [68]
+LOCATION:-
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:- - (studium szkol. wojs.)
@@ -4841,7 +4825,7 @@ SUMMARY:Wychowanie fizyczne (ćwiczenia)
 DTSTART;TZID=Europe/Warsaw:20270122T114000
 DTEND;TZID=Europe/Warsaw:20270122T131500
 UID:2027_01_22_block3_WCY22KC1S0_Wychowanie_fizyczne@wcy-planner
-DESCRIPTION:WF (ć) - [68]
+DESCRIPTION:WF (ć) - [69]
 LOCATION:-
 END:VEVENT
 BEGIN:VEVENT
@@ -4913,7 +4897,7 @@ SUMMARY:Wychowanie fizyczne (ćwiczenia)
 DTSTART;TZID=Europe/Warsaw:20270126T114000
 DTEND;TZID=Europe/Warsaw:20270126T131500
 UID:2027_01_26_block3_WCY22KC1S0_Wychowanie_fizyczne@wcy-planner
-DESCRIPTION:WF (ć) - [69]
+DESCRIPTION:WF (ć) - [70]
 LOCATION:-
 END:VEVENT
 BEGIN:VEVENT
@@ -5003,12 +4987,28 @@ DESCRIPTION:- (S.Sz.W.) - -[1]
 LOCATION:-
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Wychowanie fizyczne (ćwiczenia)
+SUMMARY:Zabezpieczenie medyczne (ćwiczenia)
+DTSTART;TZID=Europe/Warsaw:20270129T080000
+DTEND;TZID=Europe/Warsaw:20270129T093500
+UID:2027_01_29_block1_WCY22KC1S0_Zabezpieczenie_medyczne@wcy-planner
+DESCRIPTION:ZaMe (ć) 103 K [16]
+LOCATION:103 K
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Zabezpieczenie medyczne (ćwiczenia)
+DTSTART;TZID=Europe/Warsaw:20270129T095000
+DTEND;TZID=Europe/Warsaw:20270129T112500
+UID:2027_01_29_block2_WCY22KC1S0_Zabezpieczenie_medyczne@wcy-planner
+DESCRIPTION:ZaMe (ć) 103 K [17]
+LOCATION:103 K
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Zabezpieczenie medyczne (ćwiczenia)
 DTSTART;TZID=Europe/Warsaw:20270129T114000
 DTEND;TZID=Europe/Warsaw:20270129T131500
-UID:2027_01_29_block3_WCY22KC1S0_Wychowanie_fizyczne@wcy-planner
-DESCRIPTION:WF (ć) - [70]
-LOCATION:-
+UID:2027_01_29_block3_WCY22KC1S0_Zabezpieczenie_medyczne@wcy-planner
+DESCRIPTION:ZaMe (ć) 103 K [18]
+LOCATION:103 K
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Diagnostyka i tolerowanie uszkodzeń - (projekt)
